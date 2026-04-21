@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button onclick="show('a')">1</button>
+<button onclick="show('b')">2</button>
+
+<div id="a">Content 1</div>
+<div id="b" style="display:none;">Content 2</div>
+
+<script>
+function show(id){
+    document.getElementById("a").style.display="none";
+    document.getElementById("b").style.display="none";
+    document.getElementById(id).style.display="block";
+}
+</script>
+
+</body>
+</html>
